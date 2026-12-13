@@ -4,6 +4,8 @@
 
 甘い香りを一滴。仕上げの海苔で、ふっと磯の香りに。
 
+![海苔とバニラのコーンポタージュの完成イメージ](https://media.githubusercontent.com/media/H4M4CHi-ttr/astra-cookbook/main/photos/03-corn.png)
+
 [レシピカード（PNG）](../png/03-corn.png) · [目次へ](../README.md)
 
 ## 材料

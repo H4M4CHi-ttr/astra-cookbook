@@ -4,6 +4,8 @@
 
 赤みそにビターチョコを溶かし、仕上げに粉山椒をひと振り。
 
+![鶏ももの山椒チョコみそ焼きの完成イメージ](https://media.githubusercontent.com/media/H4M4CHi-ttr/astra-cookbook/main/photos/06-chicken.png)
+
 [レシピカード（PNG）](../png/06-chicken.png) · [目次へ](../README.md)
 
 ## 材料

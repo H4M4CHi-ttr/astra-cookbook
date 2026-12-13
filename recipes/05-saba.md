@@ -4,6 +4,8 @@
 
 脂ののった塩さばに、レモンが香る赤紫の大根おろし。
 
+![焼きさばのブルーベリーみぞれの完成イメージ](https://media.githubusercontent.com/media/H4M4CHi-ttr/astra-cookbook/main/photos/05-saba.png)
+
 [レシピカード（PNG）](../png/05-saba.png) · [目次へ](../README.md)
 
 ## 材料

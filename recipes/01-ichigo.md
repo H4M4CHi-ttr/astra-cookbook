@@ -4,6 +4,8 @@
 
 熱いおこげと冷たいいちご。隠し味は、ひと振りのコーヒー。
 
+![苺とおかかの焦がしバターサンドの完成イメージ](https://media.githubusercontent.com/media/H4M4CHi-ttr/astra-cookbook/main/photos/01-ichigo.png)
+
 [レシピカード（PNG）](../png/01-ichigo.png) · [目次へ](../README.md)
 
 ## 材料

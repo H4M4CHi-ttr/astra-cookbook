@@ -4,6 +4,8 @@
 
 焼き目のついたなすと白桃を、冷たいほうじ茶のだしで。
 
+![白桃と焼きなすのほうじ茶びたしの完成イメージ](https://media.githubusercontent.com/media/H4M4CHi-ttr/astra-cookbook/main/photos/02-momo.png)
+
 [レシピカード（PNG）](../png/02-momo.png) · [目次へ](../README.md)
 
 ## 材料

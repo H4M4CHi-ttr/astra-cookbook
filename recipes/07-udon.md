@@ -4,6 +4,8 @@
 
 しいたけだしにアールグレイを浸し、ベルガモットの香りを移す。
 
+![干ししいたけの紅茶クリームうどんの完成イメージ](https://media.githubusercontent.com/media/H4M4CHi-ttr/astra-cookbook/main/photos/07-udon.png)
+
 [レシピカード（PNG）](../png/07-udon.png) · [目次へ](../README.md)
 
 ## 材料

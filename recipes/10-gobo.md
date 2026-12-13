@@ -4,6 +4,8 @@
 
 コーヒーの代わりに焙煎ごぼう茶。きなことくるみを重ねて。
 
+![ごぼう茶と黒糖のティラミスの完成イメージ](https://media.githubusercontent.com/media/H4M4CHi-ttr/astra-cookbook/main/photos/10-gobo.png)
+
 [レシピカード（PNG）](../png/10-gobo.png) · [目次へ](../README.md)
 
 ## 材料

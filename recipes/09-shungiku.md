@@ -4,6 +4,8 @@
 
 春菊のほろ苦さに白チョコ。仕上げに、しょうゆせんべいを割って。
 
+![春菊とホワイトチョコのアイスの完成イメージ](https://media.githubusercontent.com/media/H4M4CHi-ttr/astra-cookbook/main/photos/09-shungiku.png)
+
 [レシピカード（PNG）](../png/09-shungiku.png) · [目次へ](../README.md)
 
 ## 材料

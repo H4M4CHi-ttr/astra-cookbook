@@ -4,6 +4,8 @@
 
 薄い皮をかじると、熱い果汁ととろけたチーズが広がる。
 
+![パインと塩昆布のチーズ春巻きの完成イメージ](https://media.githubusercontent.com/media/H4M4CHi-ttr/astra-cookbook/main/photos/04-pine.png)
+
 [レシピカード（PNG）](../png/04-pine.png) · [目次へ](../README.md)
 
 ## 材料

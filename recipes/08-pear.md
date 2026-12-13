@@ -4,6 +4,8 @@
 
 油にクミンと桜えびの香りを移し、梨は最後の10秒だけ。
 
+![梨と桜えびのクミン炒飯の完成イメージ](https://media.githubusercontent.com/media/H4M4CHi-ttr/astra-cookbook/main/photos/08-pear.png)
+
 [レシピカード（PNG）](../png/08-pear.png) · [目次へ](../README.md)
 
 ## 材料
